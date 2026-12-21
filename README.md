@@ -1,11 +1,13 @@
 
-# LABORATORIO DE MONITOREO DE RED CON ZABBIX, DHCP Y SNMP
+# Implementación de monitoreo de infraestructura de red mediante Zabbix y SNMP
+
+Implementación de una infraestructura de monitoreo de red con Zabbix 7.0, SNMP y dispositivos Cisco en GNS3, integrando Ubuntu Server, DHCP, NAT, ACL y supervisión de disponibilidad y estadísticas de red.
 
 **Instituto Tecnológico de Las Américas (ITLA)**
 
 **Asignatura:** Seguridad de Redes  
 **Estudiante:** Merolyn Mejía Abreu  
-**Matrícula:** 2025-0827  
+
 
 
 ---
@@ -576,4 +578,4 @@ En conclusión, el laboratorio permitió comprender la importancia del monitoreo
 **Instituto Tecnológico de Las Américas (ITLA)**  
 **Asignatura:** Seguridad de Redes  
 **Estudiante:** Merolyn Mejía Abreu  
-**Matrícula:** 2025-0827
+
